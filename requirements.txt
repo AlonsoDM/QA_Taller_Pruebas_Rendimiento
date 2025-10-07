@@ -1,0 +1,4 @@
+gymnasium
+pytest
+pytest-benchmark
+numpy
