@@ -79,7 +79,7 @@ Analiza qué funciones consumen más tiempo y cómo esto impacta la eficiencia g
 
 Responde las siguientes preguntas en un documento o formulario indicado por el docente:
 
-### 🔹 Sección B: Evaluación del Rendimiento
+### Sección B: Evaluación del Rendimiento
 
 5. **Registra el tiempo de ejecución total del algoritmo genético** con una configuración de 20 generaciones y 50 individuos.  
    ¿Cómo cambia este tiempo si duplicas la población?
