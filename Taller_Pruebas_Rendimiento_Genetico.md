@@ -39,7 +39,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 #### En Linux/macOS (Bash)
 ```bash
-chmod +x setup_cartpole.sh
+chmod +x run_taller.sh
 .\run_taller.sh
 ```
 
