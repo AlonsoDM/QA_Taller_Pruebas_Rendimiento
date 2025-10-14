@@ -56,24 +56,6 @@ Ejecuta pruebas adicionales con las siguientes modificaciones:
 1. Cambia el tamaño de la población en el código (`testing.py`).
 2. Modifica el número de generaciones.
 3. Ajusta la tasa de mutación y crossover.
-4. Registra el tiempo total de ejecución con herramientas como `timeit` o `pytest-benchmark`.
-
-### Paso 5: Realizar profiling del rendimiento
-Ejecuta el siguiente comando para generar un perfil de rendimiento detallado:
-
-```bash
-python -m cProfile -o profile_results.prof testing.py
-```
-
-Puedes visualizar los resultados con:
-
-```bash
-python -m pstats profile_results.prof
-```
-
-Analiza qué funciones consumen más tiempo y cómo esto impacta la eficiencia general.
-
----
 
 ## Actividades y Preguntas de Análisis
 
@@ -84,8 +66,8 @@ Responde las siguientes preguntas en un documento o formulario indicado por el d
 5. **Registra el tiempo de ejecución total del algoritmo genético** con una configuración de 20 generaciones y 50 individuos.  
    ¿Cómo cambia este tiempo si duplicas la población?
 
-6. **Identifica las funciones que más tiempo consumen** según el reporte de `cProfile`.  
-   ¿Qué conclusiones puedes sacar sobre la eficiencia del código?
+6. **Identifica las funciones que más tiempo consumen**  
+   ¿Qué conclusiones puedes sacar sobre la eficiencia del código y de los algoritmos para el aprendizaje de agentes?
 
 8. **Propón una mejora algorítmica o técnica** (por ejemplo, uso de paralelismo, vectorización o caching) que podría optimizar la eficiencia del algoritmo genético.
 
