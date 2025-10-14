@@ -34,13 +34,13 @@ Ejecuta el script correspondiente según tu sistema operativo:
 #### En Windows (PowerShell)
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\run_taller.ps1
+.\code\run_taller.ps1
 ```
 
 #### En Linux/macOS (Bash)
 ```bash
 chmod +x run_taller.sh
-.\run_taller.sh
+.\code\run_taller.sh
 ```
 
 El script creará un entorno virtual, instalará las dependencias y ejecutará automáticamente el proyecto `testing.py`.
