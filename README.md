@@ -5,7 +5,7 @@ A diferencia de los métodos tradicionales de aprendizaje por refuerzo (como Q-L
 
 ---
 
-## Fundamento Teórico
+## Fundamento Teórico - Relación con proyecto Arquitectura Cognitiva
 
 Los **algoritmos genéticos (AG)** son técnicas de optimización y búsqueda inspiradas en la **selección natural de Darwin**.  
 Cada posible solución (en este caso, una política de control del CartPole) se representa como un **individuo** dentro de una **población**.  
@@ -19,26 +19,6 @@ Mediante operadores como:
 
 En este proyecto, el **fitness** de cada individuo se calcula con base en la **duración promedio del equilibrio** del poste en el entorno `CartPole-v1`.  
 El objetivo del algoritmo genético es maximizar esa duración.
-
----
-
-## Relación con la Teoría Aplicada
-
-Este trabajo pone en práctica varios conceptos teóricos de **inteligencia artificial y aprendizaje evolutivo**:
-
-1. **Representación genética:**  
-   Cada individuo codifica los pesos o reglas de decisión que el agente usará en el entorno.
-
-2. **Evaluación con entornos simulados:**  
-   Gymnasium proporciona un entorno estandarizado y reproducible (`CartPole-v1`) para medir el rendimiento de cada agente.
-
-3. **Optimización sin gradiente:**  
-   A diferencia de los métodos basados en derivadas (como el aprendizaje profundo), los AG exploran el espacio de soluciones mediante búsqueda estocástica.
-
-4. **Evolución iterativa:**  
-   A través de múltiples generaciones, los individuos adaptan su comportamiento para lograr un equilibrio más estable del sistema.
-
-En resumen, el proyecto combina **teoría evolutiva**, **simulación física** y **aprendizaje automático sin supervisión directa**.
 
 ---
 
@@ -118,11 +98,3 @@ Durante la ejecución, se mostrará información sobre:
 - Añadir **visualización en tiempo real** de la evolución del fitness.
 
 ---
-
-## Referencias Bibliográficas
-
-1. D. E. Goldberg, *Genetic Algorithms in Search, Optimization, and Machine Learning*, Addison-Wesley, 1989.  
-2. K. A. De Jong, *Evolutionary Computation: A Unified Approach*, MIT Press, 2006.
-
----
-
