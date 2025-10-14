@@ -53,7 +53,7 @@ Durante la ejecución del script, observa cuidadosamente en consola:
 
 ### Paso 4: Analizar el rendimiento del algoritmo
 Ejecuta pruebas adicionales con las siguientes modificaciones:
-1. Cambia el tamaño de la población en el código (`testing.py`).
+1. Cambia el tamaño de la población en el código (`genetic_agent.py`).
 2. Modifica el número de generaciones.
 3. Ajusta la tasa de mutación y crossover.
 
